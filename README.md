@@ -41,8 +41,7 @@ empleados.csv
 1. Clona el repositorio desde GitHub:
 
 bash
-git clone : [https://github.com/katgutierrezt/Llanquihuetours.git](https://github.com/katgutierrezt/Llanquihuetours.git)
-```
+git clone : https://github.com/katgutierrezt/Llanquihuetours
 
 2. Abre el proyecto en Apache Netbeans
 3. Verifica que empleados.csv estén correctamente ubicados.
