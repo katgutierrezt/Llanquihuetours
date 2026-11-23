@@ -1,17 +1,17 @@
 [README.md.txt](https://github.com/user-attachments/files/34603182/README.md.txt)
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Evaluación Final Transversal – Desarrollo Orientado a Objetos I
+# 🧠 Evaluación Semana 5 – Desarrollo Orientado a Objetos I
 
 ## 👤 Autor del proyecto
 - **Nombre completo:** [Katalina Gutierrez]
 - **Sección:** [Escribe aquí tu sección]
-- **Carrera:** Ingeniería en Informática
+- **Carrera:** Analista Programador Computacional
 - **Sede:** [Online]
 
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto corresponde a la Evaluación De la semana 3 *Desarrollo Orientado a Objetos I*. Se trata de un sistema orientado a objetos desarrollado en Java,
+Este proyecto corresponde a la Evaluación De la semana 5 *Desarrollo Orientado a Objetos I*. Se trata de un sistema orientado a objetos desarrollado en Java,
 
 El proyecto fue desarrollado a partir de un caso contextualizado, abordando problemáticas reales y proponiendo una solución estructurada, modular y reutilizable.
 
@@ -19,13 +19,20 @@ El proyecto fue desarrollado a partir de un caso contextualizado, abordando prob
 
 ## 🧱 Estructura general del proyecto
 
-```plaintext
-📁 src/
-├── app/         # Clase principal con el método main
-├── model/       # Clases de dominio (Persona, Direccion,Empleado.)
+¨plaintext
+src/
+-app/
+main.Java
+-model/
+Direccion.java
+Persona.java
+Empleado.java
+-service 
+gestionPersonal.java
+-util/
+empleados.csv
 
 
----
 
 
 
@@ -33,23 +40,21 @@ El proyecto fue desarrollado a partir de un caso contextualizado, abordando prob
 
 1. Clona el repositorio desde GitHub:
 
-```bash
+bash
 git clone : [https://github.com/katgutierrezt/Llanquihuetours.git](https://github.com/katgutierrezt/Llanquihuetours.git)
 ```
 
-2. Abre el proyecto en IntelliJ IDEA.
-
-3. Verifica que los archivos `.txt` estén correctamente ubicados.
+2. Abre el proyecto en Apache Netbeans
+3. Verifica que empleados.csv estén correctamente ubicados.
 
 4. Ejecuta el archivo `Main.java` desde el paquete `app`.
 
-5. Sigue las instrucciones en consola o en la interfaz gráfica (si corresponde).
-
+5. el Main.java se ejecuta por consola 
 
 ---
 
 **Repositorio GitHub:** \[[https://github.com/katgutierrezt/Llanquihuetours](https://github.com/katgutierrezt/Llanquihuetours))]
-**Fecha de entrega:** \[09/11/2026]
+**Fecha de entrega:** \[23/11/2026]
 
 ---
 
